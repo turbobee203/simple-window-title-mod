@@ -1,0 +1,6 @@
+{
+  "screen.simplewindowtitle.config": "Simple Window Title Settings",
+  "category.simplewindowtitle.general": "General",
+  "option.simplewindowtitle.title": "Window title",
+  "option.simplewindowtitle.title.tooltip": "The exact text displayed in the Minecraft window title bar."
+}

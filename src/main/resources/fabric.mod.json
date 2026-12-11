@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "simplewindowtitle",
+  "version": "${version}",
+  "name": "Simple Window Title",
+  "description": "Sets the Minecraft window title to custom text configured with Cloth Config.",
+  "authors": [
+    "turbobee203"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.turbobee.simplewindowtitle.SimpleWindowTitleClient"
+    ],
+    "modmenu": [
+      "dev.turbobee.simplewindowtitle.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "fabric-api": "*",
+    "cloth-config": ">=26.3.161",
+    "java": ">=25"
+  },
+  "recommends": {
+    "modmenu": ">=21.0.3"
+  }
+}

@@ -18,13 +18,15 @@ A small **client-side** Fabric mod that replaces the Minecraft window title with
 - Mod Menu **21.0.3** (optional; recommended for the in-game config button)
 - Java **25** to build/run this Minecraft version
 
-The Gradle dependency for Cloth Config intentionally uses:
+The Gradle dependency for Cloth Config uses the standard `implementation` configuration:
 
 ```gradle
-modImplementation "me.shedaniel.cloth:cloth-config-fabric:26.3.161"
+implementation("me.shedaniel.cloth:cloth-config-fabric:26.3.161") {
+    exclude group: "net.fabricmc.fabric-api"
+}
 ```
 
-Do **not** append `+fabric` to that Maven version. The repository is `https://maven.shedaniel.me/`.
+Minecraft 26.1 and newer is unobfuscated and uses Fabric Loom's non-remapping plugin, so old configurations such as `modImplementation` and `modCompileOnly` are not available. The repository is `https://maven.shedaniel.me/`.
 
 ## Configure in game
 

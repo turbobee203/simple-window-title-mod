@@ -48,11 +48,16 @@ dependencies {
     clientCompileOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
 }
 
-processResources {
-    inputs.property 'version', project.version
+// Capture the version during configuration. Referencing `project` from the
+// filesMatching action accesses the Gradle script at task execution time and
+// breaks Gradle's configuration cache.
+def modVersion = project.version.toString()
+
+tasks.named('processResources') {
+    inputs.property('version', modVersion)
 
     filesMatching('fabric.mod.json') {
-        expand 'version': project.version
+        expand(version: modVersion)
     }
 }
 

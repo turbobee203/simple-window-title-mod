@@ -1,4 +1,4 @@
-# Simple Window Title (Fabric 26.3)
+# Simple Window Title (Fabric 26.4)
 
 A small **client-side** Fabric mod that replaces the Minecraft window title with the exact text you choose.
 
@@ -11,17 +11,17 @@ A small **client-side** Fabric mod that replaces the Minecraft window title with
 
 ## Requirements
 
-- Minecraft **26.3**
+- Minecraft **26.4**
 - Fabric Loader **0.20.1 or newer**
-- Fabric API **0.169.0+26.3**
-- Cloth Config **26.3.161+fabric** (required)
-- Mod Menu **21.0.3** (optional; recommended for the in-game config button)
+- Fabric API **0.169.3+26.4**
+- Cloth Config **26.4.162+fabric** (required)
+- Mod Menu **22.0.0-rc.1** (optional beta; recommended for the in-game config button)
 - Java **25** to build/run this Minecraft version
 
 The Gradle dependency for Cloth Config uses the standard `implementation` configuration:
 
 ```gradle
-implementation("me.shedaniel.cloth:cloth-config-fabric:26.3.161") {
+implementation("me.shedaniel.cloth:cloth-config-fabric:26.4.162") {
     exclude group: "net.fabricmc.fabric-api"
 }
 ```
@@ -30,7 +30,7 @@ Minecraft 26.1 and newer is unobfuscated and uses Fabric Loom's non-remapping pl
 
 ## Configure in game
 
-1. Install the mod, Fabric API, and Cloth Config in your 26.3 Fabric instance.
+1. Install the mod, Fabric API, and Cloth Config in your 26.4 Fabric instance.
 2. Install Mod Menu if you want to open settings from the Mods screen.
 3. Open **Mods → Simple Window Title → Config**.
 4. Change **Window title** and press **Done**.
